@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Quiz App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+
+    <div class="quiz-section">
+
+        <div class="top-bar">
+
+            <div>
+                <h2>Quiz Challenge</h2>
+                <p id="questionCount">Question 1 of 20</p>
+            </div>
+
+            <div class="timer">
+                ⏳ 15:00
+            </div>
+
+        </div>
+
+        <div class="question-card">
+
+            <h3 id="question">
+                What does HTML stand for?
+            </h3>
+
+            <div class="options">
+
+                <button class="option">Hyper Text Markup Language</button>
+
+                <button class="option">High Transfer Machine Language</button>
+
+                <button class="option">Home Tool Markup Language</button>
+
+                <button class="option">Hyperlink Markup Language</button>
+
+            </div>
+
+        </div>
+
+        <div class="navigation">
+
+            <button class="nav-btn">← Previous</button>
+
+            <button class="nav-btn primary">
+                Next →
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- RIGHT SIDE -->
+
+    <div class="sidebar">
+
+        <h3>Question Overview</h3>
+
+        <div class="legend">
+
+            <div><span class="green">✓</span> Correct</div>
+
+            <div><span class="red">✗</span> Wrong</div>
+
+            <div><span class="gray">−</span> Unattempted</div>
+
+        </div>
+
+        <div class="question-grid" id="questionGrid">
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
